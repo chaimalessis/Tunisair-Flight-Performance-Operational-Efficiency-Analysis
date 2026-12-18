@@ -1,0 +1,9 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+~$*
+# Power BI temporary / recovery files
+*.pbi.tmp
+*.pbix.bak
+.pbi/
+AutoRecover/
